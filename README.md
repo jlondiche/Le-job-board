@@ -1,17 +1,31 @@
 # Job Board - JL Recrutement
 
-Développeuses, développeurs, voici toutes les opportunités du moment. Vous noterez que je ne cache pas le nom des entreprises comme indiqué dans mon <a href="https://medium.com/@jlondiche/jarr%C3%AAte-le-recrutement-propri%C3%A9taire-je-d%C3%A9marre-l-open-source-6e33463aec9">post Medium</a>. Vous y trouverez également **mon code de conduite** que je m'engage à respecter pour chaque process.
+Développement web et mobile, DevOps, infrastructure, cloud, data, IA, produit, UX/UI… **Bienvenue sur notre job board dédié aux métiers de la tech.**
 
-**Pour postuler**, envoyez-moi un email à <a href="mailto:jeanne.londiche@jlrecrutement.com">jeanne.londiche@jlrecrutement.com</a>.
+Vous trouverez ici les opportunités que nous accompagnons, en CDI et en freelance. **Les noms des entreprises sont affichés** pour vous permettre de vous renseigner et de choisir les projets qui vous intéressent. Cette transparence est au cœur de [notre démarche et de notre code de conduite](https://medium.com/@jlondiche/jarr%C3%AAte-le-recrutement-propri%C3%A9taire-je-d%C3%A9marre-l-open-source-6e33463aec9), que nous nous engageons à respecter pour chaque recrutement.
 
-**Points importants :** 
-1. Si rien ne vous intéresse dans la liste ci-dessous, n'hésitez pas à m'envoyer un e-mail afin de voir ce que j'ai pour vous dans mon réseau élargi. J'ai d'autres cordes à mon arc ;).
-2. Pour le salaire : il est difficile de donner des fourchettes. **Ne vous inquiétez pas et postulez!** L'entreprise est prête à payer votre XP à son juste niveau, et je vous soutiendrai sur cette partie. **Humain & Compétences FIRST.**
-3. J'accompagne certaines entreprises depuis plus de 10ans, elles recrutent régulièrement, c'est donc normal de voir ces entreprises toujours présentes dans mon github car **elles sont en perpétuelles croissance & développement.**
+## Quelques points importants
 
-À bientôt j'espère.
+1. **Vous ne trouvez pas votre bonheur dans la liste ?** Contactez-nous quand même ! Notre réseau va au-delà des offres publiées ici. Un échange sur vos envies peut ouvrir d’autres pistes.
 
-**Avec un seul envoi de CV, vous avez accès à toutes mes offres et donc un contact direct/privilégié avec les sociétés listées ci-dessous, et bien plus encore. _Faites-moi confiance_ et gagnez un temps fou.**
+2. **Une question sur le salaire ? Parlons-en.** Les indications de rémunération ne résument pas votre profil. Si une opportunité vous intéresse, échangeons sur vos attentes : nous sommes là pour vous conseiller et défendre la valeur de vos compétences auprès de l’entreprise. **Humain & Compétences FIRST.**
+
+3. **Certaines entreprises vous semblent présentes depuis longtemps ?** Nous accompagnons plusieurs d’entre elles depuis plus de dix ans. Elles nous confient régulièrement de nouveaux recrutements : leur présence dans la durée ne signifie donc pas qu’un même poste reste ouvert.
+
+## Pour postuler
+
+Envoyez un CV ou un profil LinkedIn à jour à Jeanne, Jodia et Julie-Charlotte :
+
+- [jeanne.londiche@jlrecrutement.com](mailto:jeanne.londiche@jlrecrutement.com)
+- [jodia@jlrecrutement.com](mailto:jodia@jlrecrutement.com)
+- [julie-charlotte@jlrecrutement.com](mailto:julie-charlotte@jlrecrutement.com)
+
+**Un seul envoi suffit pour échanger sur l’ensemble de nos opportunités.** Nous prenons le temps de comprendre votre recherche et facilitons les rencontres avec les équipes qui vous correspondent.
+
+***Faites-nous confiance*** **et gagnez un temps fou.**
+
+
+--------------
 
 
 ## Les offres classées par ville pour les job en CDI.
@@ -20,7 +34,7 @@ Full remote = 🏠
 ## Paris : 
 
 - [DAYUSE](DAYUSE.md)
-	- **Senior AI-Engineer** **NEW**
+	- Senior AI-Engineer
 - [GEMMYO](GEMMYO.md)
 	- Développeur fullstack PHP - Intégration front-end
 - [UBLO.IMMO](UBLO.IMMO.md)
@@ -33,7 +47,7 @@ Full remote = 🏠
 ## Lille :
 
 - [SWEEEK](SWEEEK.md)
-	- Développeur·euse sénior·e Symfony 
+	- Développeur·euse sénior·e Symfony **POURVUS**
 
 
 ## Opportunité en Freelance / Missions :
