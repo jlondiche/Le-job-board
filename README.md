@@ -37,8 +37,8 @@ Full remote = 🏠
 	- Senior AI-Engineer
 - [GEMMYO](GEMMYO.md)
 	- Développeur fullstack PHP - Intégration front-end
-- [UBLO.IMMO](UBLO.IMMO.md)
-	- Lead Backend Engineer — Python, FastAPI **POURVU**
+- [SEZANE](SEZANE.md)
+	- Développeur·se Senior iOS 
 
 ## Lyon : 
 - [OPERA ENERGIE](OPERA_ENERGIE.md)
