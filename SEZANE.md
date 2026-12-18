@@ -46,7 +46,7 @@ Sezane recherche aujourd’hui des talents créatifs, structurés et agiles qui 
 **Missions :**
 
 * Prendre en charge l’évolution des applications iOS de Sézane : application client, catalogue et application de caisse sur iPad.
-* Lancer et porter la réflexion puis la refonte de l’application mobile, en collaboration avec Victor, le nouveau CTO et Nicolas B.
+* Lancer et porter la réflexion puis la refonte de l’application mobile.
 * Faire évoluer les parcours d’achat et de paiement, au cœur de l’expérience client.
 * Contribuer à accélérer la conception et la mise en œuvre des évolutions produit.
 * Travailler étroitement avec le lead développeur mobile pour partager la connaissance des applications et assurer leur évolution.

@@ -33,12 +33,14 @@ Full remote = 🏠
 
 ## Paris : 
 
+- [CAMPING CAR PARK](CAMPING_CAR_PARK.md)
+	- Développeur·se Backend confirmé·e — PHP / Symfony & IA++
 - [DAYUSE](DAYUSE.md)
 	- Senior AI-Engineer
 - [GEMMYO](GEMMYO.md)
 	- Développeur fullstack PHP - Intégration front-end
 - [SEZANE](SEZANE.md)
-	- Développeur·se Senior iOS 
+	- Développeur·se Senior iOS & IA++
 
 ## Lyon : 
 - [OPERA ENERGIE](OPERA_ENERGIE.md)
