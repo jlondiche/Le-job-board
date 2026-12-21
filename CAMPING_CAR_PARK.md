@@ -2,7 +2,7 @@
 
 **Domaine :** Tourisme / TravelTech / Data
 
-**Où :** Paris 2/3 Jours de TT + quelques déplacements à Pornic au début de la mission. 
+**Où :** Paris, Les halles - 2 jours de TT par semaine. 
 
 **Quoi :** Camping-Car Park — leader européen des aires pour camping-cars, avec une forte ambition de croissance à l’échelle européenne.
 
